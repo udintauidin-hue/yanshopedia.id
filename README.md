@@ -1,0 +1,2 @@
+# yanshopedia.id
+Gabut hosting
